@@ -12,9 +12,10 @@
 ```bash
 跟muse講：
 
-請不要做成 Space，也不要重新設計、不要改寫成雲端版。
 
 直接把 https://github.com/mini888/muse-file-explorer 用 git clone 下載下來，放到本機的 file-explorer 資料夾，裡面有 server.py、run.sh、README.md、folder.png 四個檔案，原封不動。
+
+請不要做成 Space，也不要重新設計、不要改寫成雲端版。
 
 然後在本機執行 bash run.sh，用瀏覽器開 http://127.0.0.1:8765，畫面上方要有深色終端機的「執行程式」面板，可以跑 ps aux，左邊要有「快速位置」側欄。
 
